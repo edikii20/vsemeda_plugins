@@ -1,0 +1,26 @@
+name: webim
+description: "Чат поддержки Webim для приложений Flutter на Android, iOS и Huawei."
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.github.edikii20.webim
+        pluginClass: WebimPlugin
+      ios:
+        pluginClass: WebimPlugin
