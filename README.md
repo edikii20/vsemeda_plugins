@@ -5,6 +5,7 @@
 | Пакет | Что делает |
 |---|---|
 | [smart_captcha](packages/smart_captcha) | Yandex SmartCaptcha: невидимая проверка и показ задания |
+| [debug_panel](packages/debug_panel) | Дебаг-панель: сеть, логи, аналитика, оверрайды, производительность |
 | [webim](packages/webim) | Чат поддержки Webim: сообщения, файлы, кнопки бота, пуши |
 
 ## Подключение
