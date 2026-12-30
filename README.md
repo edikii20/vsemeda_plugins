@@ -6,6 +6,7 @@
 |---|---|
 | [smart_captcha](packages/smart_captcha) | Yandex SmartCaptcha: невидимая проверка и показ задания |
 | [debug_panel](packages/debug_panel) | Дебаг-панель: сеть, логи, аналитика, оверрайды, производительность |
+| [analytics](packages/analytics) | Аналитика: ядро и отдельные подключения AppMetrica, AppsFlyer, Mindbox, Facebook, TikTok |
 | [webim](packages/webim) | Чат поддержки Webim: сообщения, файлы, кнопки бота, пуши |
 
 ## Подключение

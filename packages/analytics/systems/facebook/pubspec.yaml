@@ -1,0 +1,29 @@
+name: analytics_facebook
+description: "Facebook App Events для пакета analytics."
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Тот же тег, что в приложении: ссылку через path pub считает другим пакетом.
+  analytics:
+    git:
+      url: https://github.com/edikii20/vsemeda_plugins.git
+      path: packages/analytics
+      ref: analytics-v1.0.0
+  flutter_meta_appads_sdk: 1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# Действует только при разработке самого пакета, на приложения не влияет.
+dependency_overrides:
+  analytics:
+    path: ../..
